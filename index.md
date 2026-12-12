@@ -5,7 +5,7 @@ title: Jeedom Design Studio
 
 # Jeedom Design Studio
 
-Documentation publique du plugin **Jeedom Design Studio 0.90.70-beta**.
+Documentation publique du plugin **Jeedom Design Studio** — Stable **V1.0.2** et Beta **V0.90.100**.
 
 - [Documentation en français]({{ '/fr_FR/' | relative_url }})
 - [Licence et conditions d’utilisation]({{ '/fr_FR/licence.html' | relative_url }})
@@ -15,4 +15,4 @@ Documentation publique du plugin **Jeedom Design Studio 0.90.70-beta**.
 - [Tutoriels et futures vidéos YouTube]({{ '/fr_FR/tutoriels.html' | relative_url }})
 - [QuickStart PDF]({{ '/fr_FR/QuickStart_DesignStudio.pdf' | relative_url }})
 
-Le plugin est distribué en Beta via le Market Jeedom. Le code source reste dans un dépôt privé séparé ; ce site ne contient que les guides utilisateur.
+Le plugin est distribué en Stable et Beta via le Market Jeedom. Le code source reste dans un dépôt privé séparé ; ce site ne contient que les guides utilisateur.

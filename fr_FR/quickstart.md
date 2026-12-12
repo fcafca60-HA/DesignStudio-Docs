@@ -6,7 +6,7 @@ title: QuickStart
 
 # QuickStart - Installation et démarrage
 
-1. Dans le Market Jeedom, installez **Jeedom Design Studio** en canal **Beta** et activez-le.
+1. Dans le Market Jeedom, installez **Jeedom Design Studio** en canal **Stable** (V1.0.2) ou **Beta** (V0.90.100) et activez-le.
 2. Configurez, si nécessaire, les utilisateurs, droits d'accès et le mode Kiosque.
 3. Ouvrez **Plugins > Organisation > Jeedom Design Studio**.
 4. Cliquez sur **+ Jeedom > Importer TOUT le Dashboard Jeedom**.
@@ -17,7 +17,7 @@ title: QuickStart
 
 La distribution Market est précompilée. Vous n'avez pas à lancer `npm`, Node.js ni `build_frontend.sh`.
 
-[Guide complet](./) · [QuickStart PDF](./QuickStart_DesignStudio.pdf) · [Tutoriels](./tutoriels.html)
+[Guide complet](./) · [QuickStart PDF historique](./QuickStart_DesignStudio.pdf) · [Tutoriels](./tutoriels.html)
 
 
 ## Animations festives 0.90.57
@@ -28,3 +28,7 @@ Dans **Connexion Jeedom > Animations événementielles**, sélectionnez une comm
 ### Importer une caméra officielle
 
 L’assistant **Importer TOUT le Dashboard Jeedom** reconnaît les équipements du plugin Camera officiel, même sans commande INFO. Vérifiez le type **Caméra** puis choisissez un rafraîchissement **Manuel, 2, 5, 10, 30 ou 60 s** dans **Propriétés > Style**. La caméra reste réservée à Jeedom ; aucun flux n’est envoyé au site distant.
+
+## Après installation
+
+Vérifiez le numéro de version affiché en bas de Design Studio. Pour les Kiosques et les nouvelles tuiles, consultez les [tutoriels](./tutoriels.html).

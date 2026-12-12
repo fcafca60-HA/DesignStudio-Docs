@@ -18,7 +18,7 @@ Le site distant reçoit les pages et valeurs INFO publiées par Design Studio et
 
 ## Installer le frontend React distant
 
-Le workflow de publication GitHub Beta génère `resources/designstudio-remote-react-assets.zip`. Décompressez **son dossier `react/`** à la racine de l'application PHP. Cette archive n'est pas le récepteur PHP ; elle contient le moteur React et CSS du Dashboard.
+La distribution précompilée Stable ou Beta fournit `resources/designstudio-remote-react-assets.zip`. Décompressez **son dossier `react/`** à la racine de l'application PHP. Cette archive n'est pas le récepteur PHP ; elle contient le moteur React et CSS du Dashboard.
 
 À chaque évolution du code React, utilisez le bundle de **la version correspondante**. La modification de données, de couleurs, de tuiles ou de pages dans Jeedom ne nécessite généralement pas de nouveau bundle React, si les composants sont déjà pris en charge.
 

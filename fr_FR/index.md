@@ -1,5 +1,3 @@
-> **Version actuelle : V0.90.70-beta** — Nouvelle tuile WLED et copie des GIF/images des Virtual via Copier Style.
-
 ---
 layout: default
 permalink: /fr_FR/
@@ -8,7 +6,7 @@ title: Jeedom Design Studio - Guide utilisateur
 
 # Jeedom Design Studio
 
-**Version 0.90.70-beta — WLED, correctif de copie des GIF Virtual (validation Jeedom en attente)**
+**Stable V1.0.2 · Beta V0.90.100 — décembre 2026**
 
 Créez et personnalisez des pages de supervision Jeedom : tuiles interactives, températures, éclairage, énergie, thermostats, historique, Smart Layout, seuils de couleurs, animations et mode Kiosque.
 
@@ -27,16 +25,16 @@ Créez et personnalisez des pages de supervision Jeedom : tuiles interactives, t
 - [Aide détaillée intégrée](./help.html)
 - [QuickStart illustré (PDF)](./QuickStart_DesignStudio.pdf)
 
-## Installation via le Market Jeedom (Beta)
+## Installation via le Market Jeedom
 
 1. Dans Jeedom, ouvrez **Plugins > Gestion des plugins > Market**.
-2. Recherchez **Jeedom Design Studio**, puis choisissez **Installer beta**.
+2. Recherchez **Jeedom Design Studio**, puis choisissez le canal **Stable** (recommandé) ou **Beta**.
 3. Activez le plugin et réglez les autorisations.
 4. Ouvrez **Plugins > Organisation > Jeedom Design Studio**.
 5. Dans l'éditeur, sélectionnez **+ Jeedom > Importer TOUT le Dashboard Jeedom**.
 6. Vérifiez les types des équipements proposés, cliquez sur **Créer le Dashboard validé** et enregistrez.
 
-**Aucune compilation React ni installation de Node.js n'est nécessaire avec la version GitHub/Market Beta**, car les fichiers React sont précompilés dans `app/`. La version File destinée aux essais peut en revanche nécessiter `build_frontend.sh`.
+**Aucune compilation React ni installation de Node.js n'est nécessaire avec la version GitHub/Market**, car les fichiers React sont précompilés dans `app/`. La version File destinée aux essais peut en revanche nécessiter `build_frontend.sh`.
 
 ## Modifier les tuiles
 
@@ -57,7 +55,7 @@ La publication distante est facultative. Elle transmet uniquement les pages choi
 1. Installer et configurer le site PHP distant avec son identifiant d'installation et une clé HMAC distincte.
 2. Dans Jeedom, ouvrir la **Publication distante** du plugin, fournir l'URL API HTTPS et la même clé, puis choisir les pages.
 3. Publier maintenant pour tester. Le rafraîchissement récurrent utilise la fréquence configurée.
-4. Sur le serveur distant, placer le bundle React de la **même version** sous `react/` ; le workflow GitHub génère `resources/designstudio-remote-react-assets.zip` dans la branche `beta`.
+4. Sur le serveur distant, placer le bundle React de la **même version** sous `react/` ; le workflow GitHub génère `resources/designstudio-remote-react-assets.zip` dans la distribution Market correspondante.
 5. Ne jamais écraser `config.php` ni `private/` lors d'une mise à jour du site distant.
 
 ## Sécurité et sauvegarde
@@ -76,7 +74,7 @@ La tuile Camera est **générique** : elle utilise l’identifiant d’un équip
 
 Dans **Propriétés > Style**, choisir un rafraîchissement **Manuel / 2 / 5 / 10 / 30 / 60 secondes** et le cadrage **Contenir / Remplir**. Un clic sur l’image l’agrandit. Le proxy Jeedom sert un JPEG pour les sources HTTP JPEG/MJPEG ; pour les autres configurations il utilise `getSnapshot()` du plugin Camera officiel, avec des résultats qui dépendent du modèle et de la configuration. Pas de PTZ dans cette tuile. Les flux et identifiants caméra ne sont **jamais publiés vers OVH** ; sur le site distant la tuile n’affiche pas la vidéo. Le proxy exige une session Jeedom et les droits de l’équipement.
 
-La version **GitHub Beta/Market** comporte le front-end React précompilé par GitHub Actions. Il ne faut pas lancer `build_frontend.sh` après une installation depuis le Market.
+La version **GitHub/Market** comporte le front-end React précompilé par GitHub Actions. Il ne faut pas lancer `build_frontend.sh` après une installation depuis le Market.
 
 
 ## Vérification Config — Beta 0.90.63
@@ -88,4 +86,14 @@ Dans l’éditeur, cliquez sur **🛡 Vérification Config** après **Enregistre
 
 Dans **Paramètres de la page → Dimensions du canevas**, choisissez la grille historique de 12 colonnes (par défaut) ou une grille de 24/48 colonnes pour placer plus précisément les widgets sur des fonds de plan. Aucune ancienne page n’est convertie automatiquement. La conversion est explicitement confirmée, avec refus si une réduction provoquerait des collisions ou débordements. Grille visuelle facultative en conception uniquement. Les tuiles Texte Micro utilisent leurs paramètres de police, fond, alignements et animations.
 
-**Version beta non validée sur Jeedom :** déploiement Market interdit jusqu’aux tests manuels.
+
+
+## Nouveautés Stable V1.0.2 et Beta V0.90.100
+
+- [PIN individuels et audit Kiosque](./tutoriels.html) : protéger les commandes et consulter les actions depuis la configuration administrateur.
+- [Agenda et MyBin](./help.html#rc26-agenda-mybin-import) : importer les calendriers et les collectes dans les pages.
+- Virtuel en sections : régler les styles, titres et seuils par sous-tuile.
+- Résumé Énergie : la batterie est masquée si aucune donnée n’est configurée.
+- Navigation inter-Kiosques et animations saisonnières sur les pages autorisées.
+
+[Historique complet](./changelog.html) · [Aide détaillée](./help.html)

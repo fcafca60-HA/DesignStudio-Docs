@@ -1,3 +1,29 @@
+---
+layout: default
+permalink: /fr_FR/changelog-light.html
+title: Résumé des évolutions
+---
+
+# Résumé des évolutions
+
+[Historique détaillé](./changelog.html) · [Guide utilisateur](./)
+
+## V1.0.2 Stable — 12/12/2026
+
+Version disponible sur le Market Jeedom, issue de la Beta V0.90.100. Installation Stable depuis le Market validée sur Jeedom.
+
+- **Kiosque :** PIN de déverrouillage et d’actions indépendants par token, héritage des PIN globaux, pavé tactile facultatif et navigation inter-Jeedom.
+- **Audit :** journal des actions et des refus, horodatage serveur, consultation administrateur et conservation de 30 jours. Aucun PIN ni token complet dans les journaux.
+- **Tuiles :** Agenda Jeedom (liste, semaine, mois), MyBin (collectes et alertes), Virtuel en sections avec seuils et styles par sous-tuile.
+- **Énergie et animations :** batterie masquée si non configurée ; animations saisonnières dans les Kiosques autorisés.
+- **Installation :** frontend principal et distant précompilés ; aucun Node.js nécessaire sur Jeedom. Sauvegardez vos projets avant mise à jour.
+
+## V0.90.100 Beta — 12/12/2026
+
+Beta publiée sur GitHub, issue de la V0.90.97 RC31 File validée. Les évolutions détaillées ci-dessous sont reprises dans la Stable V1.0.2.
+
+### Évolutions antérieures
+
 # Jeedom Design Studio — Changelog Light
 
 **Historique synthétique des évolutions depuis la série 0.70 jusqu’à V0.90.88-beta RC1**  

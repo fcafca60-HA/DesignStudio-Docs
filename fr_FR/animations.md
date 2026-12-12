@@ -4,7 +4,7 @@ permalink: /fr_FR/animations.html
 title: Animations festives Design Studio
 ---
 
-# Animations festives - V0.90.57 Beta
+# Animations festives
 
 Les animations s'affichent au-dessus du Dashboard sans intercepter les clics. Elles sont désactivées par défaut.
 
@@ -42,3 +42,7 @@ Aucune commande ACTION n'est exécutée et aucune requête AJAX supplémentaire 
 ## Site Web distant
 
 La même animation peut apparaître sur OVH à condition de publier la commande INFO et les paramètres, puis d'installer le bundle React distant **de la même version**. Le récepteur PHP et ses secrets ne doivent pas être remplacés pour une simple mise à jour des décors.
+
+## Kiosques (Stable V1.0.2 / Beta V0.90.100)
+
+Les animations saisonnières peuvent être pilotées par une commande INFO autorisée pour les pages du Kiosque. Elles ne donnent aucun droit ACTION supplémentaire. Vérifiez la date, l’heure et le fuseau horaire du terminal si un équipement apparaît à tort hors communication.

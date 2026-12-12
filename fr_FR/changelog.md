@@ -1,3 +1,248 @@
+---
+layout: default
+permalink: /fr_FR/changelog.html
+title: Historique des versions
+---
+
+# Historique des versions
+
+[Résumé des évolutions](./changelog-light.html) · [Guide utilisateur](./)
+
+## V1.0.2 Stable — 12/12/2026
+
+Version disponible sur le Market Jeedom, issue de la Beta V0.90.100. Installation Stable depuis le Market validée sur Jeedom.
+
+- **Kiosque :** PIN de déverrouillage et d’actions indépendants par token, héritage des PIN globaux, pavé tactile facultatif et navigation inter-Jeedom.
+- **Audit :** journal des actions et des refus, horodatage serveur, consultation administrateur et conservation de 30 jours. Aucun PIN ni token complet dans les journaux.
+- **Tuiles :** Agenda Jeedom (liste, semaine, mois), MyBin (collectes et alertes), Virtuel en sections avec seuils et styles par sous-tuile.
+- **Énergie et animations :** batterie masquée si non configurée ; animations saisonnières dans les Kiosques autorisés.
+- **Installation :** frontend principal et distant précompilés ; aucun Node.js nécessaire sur Jeedom. Sauvegardez vos projets avant mise à jour.
+
+## V0.90.100 Beta — 12/12/2026
+
+Beta publiée sur GitHub, issue de la V0.90.97 RC31 File validée. Les évolutions détaillées ci-dessous sont reprises dans la Stable V1.0.2.
+
+### Synthèse technique depuis V0.90.98 (préparation du 11/12/2026)
+
+- **Kiosque et securite** : autorisations des pages et des commandes fiabilisees, PIN et confirmations preserves, edition des tokens sans changer leur URL ; bouton Quitter vers une page fermee, pavé PIN tactile optionnel.
+- **PIN par Kiosque (RC30)** : PIN de deverrouillage et PIN des actions independants pour chaque token, heritant des PIN globaux par defaut. Sessions et preuves PIN isolees par token.
+- **Journal d audit (RC31)** : historique des actions Kiosque (heure serveur, Kiosque, IP, commande, resultat), PIN valides/refuses, scenarios, thermostats, requetes de liens externes ; vue administrateur, log Jeedom `designstudio_kiosk_audit`, conservation 30 jours. Aucun PIN ni token en clair.
+- **Navigation multi-Jeedom** : boutons HTTP(S) avec protection PIN/confirmation, choix meme ou nouvel onglet et page cible `?page=` ; correction du cookie `SameSite=Lax` pour les redirections entre Kiosques.
+- **Virtuel** : mode Sections, personnalisation par sous-tuile, titres, seuils et visibilites, rendu Dashboard harmonise avec l apercu.
+- **Nouvelles tuiles Agenda et MyBin** : affichage Agenda liste/semaine/mois ; MyBin pour toutes les collectes avec alertes animees, assistant Import Jeedom et proprietes Donnees/Style.
+- **Energie et affichage** : batterie masquee si non configuree, animations saisonnieres en Kiosque selon les commandes INFO autorisees.
+- **Documentation** : aide integree et changelog actualises ; modifications compatibles avec les anciens projets JSON.
+
+Note : l anciennete de communication depend de l horloge du navigateur. Les terminaux Kiosque doivent avoir la bonne date et le bon fuseau horaire. La Beta V0.90.98 est conservee comme reference anterieure, la Stable V1.0.0 était inchangée lors de cette préparation.
+
+## V0.90.97 RC30 File — PIN individuels des Kiosques (local)
+
+- Ajout facultatif d'un **PIN de déverrouillage** et d'un **PIN des actions** spécifiques à chaque token Kiosque.
+- Héritage automatique des codes globaux si aucun PIN spécifique n'est défini ; conservation des tokens existants.
+- Modification des deux PIN depuis le formulaire **Modifier un Kiosque existant**, sans recréer son URL ni modifier les pages ou permissions.
+- Déverrouillages spécifiques isolés par token, révocation des preuves PIN à chaque changement.
+- Aucun changement au verrouillage en lecture, aux autorisations Jeedom, à la navigation inter-Kiosques ou au pavé tactile.
+
+## V0.90.97 RC11 File — Animations et Virtuel (07/12/2026)
+
+- Accès direct aux animations événementielles depuis Outils (et menu mobile), même Jeedom connecté.
+- Fonds des sous-tuiles Virtuel corrigés dans le Dashboard lorsqu’une plage individuelle définit la couleur de fond.
+- Pas de nouveaux réglages ni de changement des commandes Jeedom.
+
+## V0.90.97 RC9 File — Correctif affichage blanc RC8 (07/12/2026)
+
+- Correction de la variable `localBand` non définie dans le rendu des sous-tuiles Virtuel.
+- Suppression de sa déclaration accidentelle dans `virtualMedia()`.
+- Conservation du moteur des seuils individuels, de Sections et de tous les réglages RC8.
+- Aucun changement des commandes Jeedom, du JSON et de la Stable.
+
+## V0.90.97 RC8 File — Seuils individuels du Virtuel (06/12/2026)
+- Bouton Seuils pour chaque commande INFO numérique dans Style > Organiser les données.
+- Réutilisation des plages et couleurs dynamiques existantes : texte, halo/cadre et fond facultatif.
+- Aperçu PC/mobile et rendu Dashboard mis à jour selon la valeur Jeedom ; seuils invalides ou données manquantes = style normal.
+- Règles mémorisées dans le JSON, préservées à la synchronisation, compatibles avec Copier / Coller Style.
+- Les commandes ACTION, les seuils généraux, les autres widgets et la Stable V1.0.0 ne sont pas modifiés.
+
+## V0.90.97 RC7 File — Editeur visuel de Virtual (06/12/2026)
+- Organisation interactive des commandes dans Style : disposition Liste/Cartes/Principale/Sections, ordre, noms, tailles et visibilite.
+- Apercu simplifie ordinateur / smartphone ; nouvelles sections facultatives.
+- Synchronisation de la structure Virtual preservant l'ordre personnalise et les sections.
+- Aucun changement des commandes Jeedom, des seuils, du moteur de visibilite ou de la branche Stable.
+
+## V0.90.97 RC6 File — Chaudière (04/12/2026)
+
+- Flux hydraulique sans à-coups, flèches départ et retour en sens opposés ; arrêt du mouvement selon INFO Circulateur, préférences d’animation existantes et accessibilité. Aucun nouveau paramètre.
+
+## V0.90.97-beta RC4 File (04/12/2026) — Disjoncteur Zigbee animé
+- Nouvelle tuile spécialisée **Disjoncteur** au style DIN / néon, vues Premium, Compacte, Détaillée et bouton ⓘ.
+- Association des commandes INFO et ACTION du TS011F via les identifiants logiques ou noms Jeedom.
+- Seuils Style effectifs : puissance, courant, tension et LQI. Couleurs normale/avertissement/alerte, halo et animations conditionnelles.
+- Le levier reflète le retour INFO de l'équipement. Aucune coupure automatique sur franchissement de seuil ; actions utilisateur uniquement, avec protections Jeedom.
+- Aide HTML et contexte projet actualisés ; V1.0.0 Stable et workflow GitHub inchangés.
+
+## V0.90.97 RC2 File — Modes Tempo et rteEcowatt
+
+- Modes Classique / Chronologie / Complet configurés dans Style et accessibles par bouton sur la tuile (option désactivable).
+- Bouton « i » : sources, périodes, couleurs, tarifs, compteurs et état des affectations.
+- Frise de deux jours : HP 6h-22h, HC 22h-6h, changement de jour Tempo à 6h.
+- Commandes rteEcowatt Tempo RTE identifiées par leur ID logique, paramètres EDF historiques préservés.
+- Valeurs tarifaires INFO prioritaires, JSON du plugin puis valeurs manuelles. Aucun tarif fabriqué.
+
+## V0.90.97-beta RC1 File — 01/12/2026
+
+- Historique : suppression de l'infobulle native d'aide qui masquait les mesures au survol.
+- Consignes de zoom affichees en permanence sous le graphique, sans masquer les valeurs.
+- Zoom, double-clic, infobulles de mesure et selection multi-commandes conserves.
+- Base V0.90.95 RC2 (smartphone/Luminosite), aucune modification de la Stable V1.0.0.
+
+## V0.90.95-beta RC2 File (29/11/2026)
+- Correction du dimensionnement de la mesure Luminosite sur mobile et Smart Layout, par hauteur reelle de la tuile.
+
+## V0.90.95-beta RC1 File — Responsive smartphone (29/11/2026)
+
+- Luminosite Zigbee : valeur et unite prioritaires, disposition mobile compacte ; graphe et soleil animes masques sur smartphone, historique conserve au toucher de la valeur.
+- Verifications CSS mobile additionnelles des capteurs Zigbee, des indicateurs industriels et des conteneurs de tuiles riches.
+- Aucune migration de projet ni modification des actions Jeedom. Version File de validation avant regeneneration de la V1.0.0 Stable.
+
+## V0.90.94-beta — Publication GitHub BETA (28/11/2026)
+- Promotion de la V0.90.93 RC1 File validée, sans modification du comportement des widgets ni du format des projets JSON.
+- Section « Type de tuile - Style » retirée sur toutes les tuiles : sélection des types exclusivement depuis la bibliothèque.
+- Tuile Valeur réglable : meilleure ergonomie mobile, champ et boutons plus lisibles, messages utiles préservés.
+- Nouvel habillage DesignStudio, indicateurs, Tempo, Chaudière, NativeWidget, variables et 45 SVG conservés.
+- Identité `0.90.94-beta-plugin • BETA` ; compilation des deux frontends et publication de `beta` par GitHub Actions après contrôles.
+- Workflow `publish-beta.yml` inchangé ; `CONTEXT_PROJECT.md` exclu des sources GitHub et du runtime Market.
+
+## V0.90.93-beta RC1 File — 28/11/2026
+- Propriétés > Style : retrait du sélecteur de conversion « Type de tuile - Style » sur toutes les tuiles ; le choix des types reste dans la bibliothèque.
+- Valeur réglable : mise en page mobile corrigée avec champ numérique non comprimé, bouton de validation sur une ligne distincte et statuts pertinents préservés.
+- JSON projet, données Jeedom, bibliothèque et workflow GitHub inchangés.
+
+## V0.90.92-beta — Publication GitHub BETA (22/11/2026)
+
+- Promotion de la V0.90.91 RC5 validée, sans nouvelle fonctionnalité ni modification du format JSON projet.
+- Corrections RC5 des indicateurs incluses : codes feu tricolore, couleurs et inversion LED, tailles, Style et aide.
+- Fonctions RC4 incluses : variables Jeedom et tuile Valeur réglable.
+- Identité `0.90.92-beta-plugin` et `BETA`, sans suffixe RC.
+- `.github/workflows/publish-beta.yml` remplacé **exactement** par le workflow fourni pour cette publication.
+- GitHub Actions compile le frontend principal et distant, contrôle PHP, versions, SVG et publie exclusivement le runtime précompilé sur `beta` après vérifications.
+- `CONTEXT_PROJECT.md` exclu du dépôt et du runtime GitHub ; historique local non publié.
+- Tests effectifs sur Jeedom et exécution GitHub Actions à confirmer après publication.
+
+## V0.90.91-beta RC5 File - Indicateurs (21/11/2026)
+Corrections du feu tricolore, des couleurs de segments LED et de leur inversion. Redimensionnement des representations ; couleur normale deplacee dans Style ; aide mise a jour. RC4 conservee pour toutes les autres fonctionnalites.
+
+# Design Studio V0.90.91-beta RC4 File (21/11/2026)
+
+## Fonctionnalites
+- Fenetre Affectation des donnees : onglets Commandes / Variables dans le panneau droit. Selection d'une variable Jeedom pour chaque slot INFO compatible, sans transformer les anciens IDs de commandes.
+- Liaison variable : nouvel objet optionnel `variableBindings` par widget (nom par slot), sans changement de la structure des liaisons commandes `jeedomCommandId` et `multiBindings`.
+- Catalogue `variableList` existant reutilise (administrateur) et valeurs `variableBatch` existantes reutilisees pour les utilisateurs autorises. Limite de 100 variables par batch.
+- Nouvelle tuile Valeur reglable dans la bibliotheque Affichage : trois representations (boutons +/-, curseur, saisie), plage min/max, pas, validation manuelle.
+- Ecriture mode Variable : endpoint numeric-only `variableSet`, reserve a une session administrateur Jeedom avec controles nom, plage, PIN d'action configure et verification de lecture. Tokens kiosque/remote interdits.
+- Ecriture mode ACTION : commande Jeedom de sous-type slider liee au slot `writeAction` ; l'INFO principale reste en lecture seule et confirme la valeur au cycle de rafraichissement suivant.
+- Jamais d'ecriture lors du mouvement du curseur, uniquement sur Valider. Aucune simulation d'une valeur apres un echec. Les ecritures ne sont pas disponibles en Remote Dashboard.
+- Version de runtime : `0.90.91-beta-plugin - RC4` ; paire suivante 0.90.92 pour la release GitHub sans RC.
+
+## Compatibilite
+- Les commandes INFO et multiBindings existantes sont conservees ; variableBindings est une propriete facultative.
+- Les tuiles anciennes sont inchangees, et le PHP d'ecriture variable n'est invoque que pour la nouvelle tuile.
+- NativeWidget, Chaudiere, Tempo, indicateurs, historique et 45 SVG preserves.
+- `.github/workflows/publish-beta.yml` strictement inchange par rapport a RC3. Ne jamais mettre CONTEXT_PROJECT.md dans une release GitHub.
+
+## Tests requis sur Jeedom
+1. Installer File RC4 apres sauvegarde du projet et du repertoire plugin ; verifier le build frontend.
+2. Affecter une variable numerique au slot principal d'une tuile Indicateurs ; modifier la variable avec un scenario ; verifier le rafraichissement.
+3. Affecter une variable a une donnee secondaire de la tuile Ballon ; conserver les anciennes commandes associees aux autres slots.
+4. Tester Valeur reglable en mode Variable avec un administrateur. Enregistrer, recharger et relire l'INFO.
+5. Tester Valeur reglable avec une INFO et une ACTION slider du meme equipement. Ne pas affecter une ACTION autre que slider.
+6. Tester une saisie hors plage, un utilisateur non admin, le mode distant et un timeout/erreur Jeedom.
+7. Reouvrir un projet RC3/RC2 et verifier commandes INFO, Tempo, Chaudiere et NativeWidget.
+
+## Limites de validation
+- Syntaxe statique TSX/PHP/Shell et comparaison des fichiers : controles locaux.
+- npm ci hors reseau echoue si paquet yallist absent du cache ; compilation Vite complete non validee.
+- Comportement reel de scenario::setData et confirmation UI a valider sur Jeedom.
+
+---
+
+## V0.90.91-beta RC3 File (20/11/2026) - Fusion Texte + Valeur : tailles independantes
+- Widget Texte : deux tailles en pixels, independantes dans Proprietes > Style, pour le texte secondaire (sous-titre) et la valeur principale.
+- Chaque taille est facultative (Auto). Sans nouveau reglage, la presentation des projets existants reste inchangee.
+- Copie du Style et sauvegarde du projet : les deux proprietes sont conservees. L'unite suit la valeur ; les INFO Jeedom restent intactes.
+- Aucun changement du workflow GitHub. Livraison File uniquement ; version visible 0.90.91-beta-plugin / RC3.
+
+## V0.90.91-beta RC1 File (20/11/2026) - Propriétés Style simplifiées
+- Suppression du sélecteur générique « Type de tuile - Style » pour Indicateurs, Chaudière gaz et Tempo EDF : le type est déjà défini dans la bibliothèque.
+- Conservation de leurs réglages graphiques propres, des liens INFO Jeedom, historiques, seuils, visibilité et des données du projet.
+- Les autres types de tuiles conservent le sélecteur et sa boîte de confirmation de conversion.
+- Version visible : 0.90.91-beta-plugin • RC1. Distribution File uniquement ; aucune modification du workflow GitHub.
+
+## V0.90.91-beta File (20/11/2026) - Indicateurs industriels
+
+- Une tuile Indicateurs, 17 visuels choisis dans Style.
+- ProgressBar, VU-metre LED, batterie, jauges, bargraphe, cuve, thermometre, manometre, afficheur digital, voyant, moteur, flux, colonne lumineuse, mini-courbe, anneau, double jauge, bipolaire.
+- Orientation, sens, plage min/max, seuils, couleurs, animations, historique et INFO secondaires.
+- Aucun changement du workflow GitHub Beta ; conservation des tuiles et projets precedents.
+
+## V0.90.90-beta (18/11/2026) - Consolidation RC6 validee
+
+- Publication prevue sur GitHub Beta sans suffixe RC; socle identique a V0.90.89 RC6 validee sur Jeedom.
+- Mode Dashboard : bandeau masque par defaut, bouton information devant Home, version uniquement en bas a droite, mode Conception conserve.
+- Tuiles Chaudiere gaz et Tempo EDF : configurables (INFO, historique, seuils, visibilites, halos, animations douces).
+- Widgets natifs Jeedom : correction du graphique de fond meteo conservee.
+- Lignes de flux : inversion individuelle du sens d'animation conservee.
+- Publication protegee par verification precompilation, PHP, JS/CSS, deux fichiers natifs et 45 SVG dans le commit beta.
+- Aucune migration automatique des projets JSON ni changement de commande Jeedom.
+
+## V0.90.89-beta RC6 (File locale) - Interface Dashboard simplifiee
+
+- Bandeau superieur masque par defaut en Dashboard; bouton info avant Home pour le reafficher a la demande.
+- Bandeau compact, version conservee en bas a droite; suppression du bouton Jeedom redondant et du badge de connexion en Dashboard.
+- En Conception, titre sur une ligne et outils existants conserves. Reglage du bandeau memorise localement pour chaque mode.
+- Aucun changement des tuiles, des commandes INFO, des historiques ou des donnees des projets.
+
+## 0.90.89-beta RC5 (18/11/2026)
+
+- Tempo EDF : suppression des anneaux rotatifs de type roue; halos doux et pulsations sans rotation.
+- Reglages, tarifs, commandes INFO, historiques, visibilites et correctifs NativeWidget conserves.
+- Distribution File locale en test, publication GitHub non effectuee.
+
+## V0.90.89-beta RC4 (File locale) - Animations Tempo EDF
+
+- Anneau central anime, anneaux des jours restants, mise en valeur du tarif HC/HP actif, changement de couleur pour demain et synchronisation en cours.
+- 5 interrupteurs dans Style et choix de vitesse, sans changer les INFO, prix, historiques et visibilites.
+- Effets desactivables globalement ; prise en compte de la reduction des animations du navigateur.
+- Pas de publication GitHub ; validation fonctionnelle sur Jeedom a effectuer.
+
+## 0.90.89-beta RC3 (File locale)
+
+- Correction du graphique de fond des widgets Jeedom natifs (ancrage et transparence).
+- Mesure iframe sans prise en compte de la surface absolue du graphique de fond.
+- Identification RC3 et preservation des tuiles Chaudiere/Tempo RC2.
+
+## V0.90.89-beta RC2 (File) — Diagramme chaudiere (17/11/2026)
+- Remplacement de l'icone abstraite du circulateur par une pompe en ligne a rotor 3 pales ; rotation limitee au rotor, selon l'etat INFO.
+- Remplacement du losange de vanne 3 voies par un schema hydraulique a trois raccords, actionneur oriente selon la position INFO.
+- Historique au clic, seuils, visibilites, modes halo/animation, Tempo EDF et autres widgets preserves.
+- RC2 locale en evaluation, sans publication GitHub Beta.
+
+### V0.90.89-beta File RC1 - Chaudiere gaz et Tempo EDF (17/11/2026)
+
+- Deux nouveaux types de tuiles : **Chaudiere gaz** (schema hydraulique, circulation animee, vanne 3 voies, bruleur, Systeme, temperatures, consignes, ECS et relais) et **Tempo EDF** (couleurs jour/demain, jours restants et les six tarifs HC/HP).
+- Selection dans la bibliotheque et dans **Proprietes > Style > Type de tuile** ; toute conversion passe par le dialogue de confirmation existant.
+- Liaisons INFO configurables pour chaque mesure avec ouverture de l'historique Jeedom au clic si la commande est disponible ; affichage `—` en l'absence de donnees.
+- **Style** : presentation complete/compacte, halos, animations, libelles individuels et seuils min/max par mesure ; **Visibilite** : Auto/Afficher/Masquer par zone.
+- Analyse du plugin `edf_tempo` fourni : tarifs stockes dans sa configuration, non exposes comme commandes INFO ; la tuile permet de lier des INFO de tarifs externes ou de saisir les six tarifs manuellement, sans recuperation distante supplementaire.
+- Aucune commande ACTION ajoutee, aucune modification des autres tuiles, aucune migration automatique des projets.
+- **Statut : RC1 File pour validation sur Jeedom.** Compilation Vite/TypeScript complete non validee dans l'environnement de preparation (dependance npm absente).
+
+### V0.90.88-beta GitHub RC2 — Publication Beta sécurisée (17/11/2026)
+
+- Correction de la chaine `main -> beta` : vérification des fichiers `nativeWidget.php`, `runtime_frontend.php` et de la bibliothèque de 45 SVG dans le **commit réellement publié**.
+- Le workflow se déclenche aussi lorsque `nativeWidget.php` ou les ressources changent ; vérification du SHA distant après publication.
+- Le paquet Market doit être précompilé et testé avant le push. Aucune modification fonctionnelle aux widgets, données utilisateur ou commandes Jeedom.
+- Version visible `0.90.88-beta-plugin • RC2`. Publication réelle sur GitHub et validation Jeedom restent à effectuer.
+
 ### V0.90.88-beta File RC1 — Sens d’animation individuel des lignes de flux (14/11/2026)
 
 - **Propriétés → Style → Ligne de flux** : case « Inverser le sens de l’animation », placée juste sous « Halo lumineux du tracé ».
