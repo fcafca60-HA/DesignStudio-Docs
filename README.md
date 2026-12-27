@@ -1,7 +1,5 @@
-**Version de documentation : V0.90.70-beta** (WLED, correction Copier/Coller Style Virtual).
+# Jeedom Design Studio — Documentation Stable V1.0.4
 
-# DesignStudio Docs — 0.90.70-beta
+[Guide français](fr_FR/index.md) · [Tuiles et actions](fr_FR/guide-104.md) · [Changelog](fr_FR/changelog.md)
 
-Documentation publique, mise à jour pour Camera et l’import Dashboard Jeedom. Pas de code source ni de secrets.
-
-La documentation contient la page `fr_FR/licence.md` et le texte intégral `LICENSE.txt`. Usage commercial soumis à autorisation écrite préalable.
+Site GitHub Pages sous /DesignStudio-Docs. Licence et conditions dans [LICENSE.txt](LICENSE.txt).

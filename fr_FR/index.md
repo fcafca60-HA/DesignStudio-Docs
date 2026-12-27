@@ -6,13 +6,17 @@ title: Jeedom Design Studio - Guide utilisateur
 
 # Jeedom Design Studio
 
-**Stable V1.0.2 · Beta V0.90.100 — décembre 2026**
+**Stable V1.0.4 · Beta V0.90.100 — décembre 2026**
 
 Créez et personnalisez des pages de supervision Jeedom : tuiles interactives, températures, éclairage, énergie, thermostats, historique, Smart Layout, seuils de couleurs, animations et mode Kiosque.
 
-> Version Beta : faites une sauvegarde de vos pages avant la mise à jour et vérifiez les autorisations des utilisateurs.
+> Avant toute mise à jour, faites une sauvegarde de vos pages avant la mise à jour et vérifiez les autorisations des utilisateurs.
 
 > **Licence :** utilisation gratuite dans les conditions de la [licence non commerciale](./licence.html). Toute exploitation commerciale du logiciel nécessite une autorisation écrite préalable.
+
+## Nouveautés de la Stable V1.0.4
+
+[Configurer les tuiles et les actions](./guide-104.html) pour protéger une commande, consulter un historique, comparer les consommations Eficia, suivre la production et vérifier le tarif Linky.
 
 ## Accès rapide
 

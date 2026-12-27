@@ -43,6 +43,11 @@ Aucune commande ACTION n'est exécutée et aucune requête AJAX supplémentaire 
 
 La même animation peut apparaître sur OVH à condition de publier la commande INFO et les paramètres, puis d'installer le bundle React distant **de la même version**. Le récepteur PHP et ses secrets ne doivent pas être remplacés pour une simple mise à jour des décors.
 
-## Kiosques (Stable V1.0.2 / Beta V0.90.100)
+## Kiosques (Stable V1.0.4 / Beta V0.90.100)
 
 Les animations saisonnières peuvent être pilotées par une commande INFO autorisée pour les pages du Kiosque. Elles ne donnent aucun droit ACTION supplémentaire. Vérifiez la date, l’heure et le fuseau horaire du terminal si un équipement apparaît à tort hors communication.
+
+
+## Pour aller plus loin
+
+[Guide pratique V1.0.4 · Protéger une action, personnaliser les tuiles et lire les graphiques](./guide-104.html)

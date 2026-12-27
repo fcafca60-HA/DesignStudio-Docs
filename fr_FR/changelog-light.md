@@ -8,6 +8,15 @@ title: Résumé des évolutions
 
 [Historique détaillé](./changelog.html) · [Guide utilisateur](./)
 
+## V1.0.4 Stable — 27/12/2026
+
+- Confirmation facultative des actions et visibilité du bouton historique par tuile.
+- Suivi énergétique Eficia avec comparaison multisite.
+- Suivi de production BoxOnLine, TestForge et cadenceur ATS.
+- Correction du tarif Linky et conservation des affectations manuelles.
+
+[Exemples et réglages de la V1.0.4](./guide-104.html)
+
 ## V1.0.2 Stable — 12/12/2026
 
 Version disponible sur le Market Jeedom, issue de la Beta V0.90.100. Installation Stable depuis le Market validée sur Jeedom.
@@ -29,7 +38,7 @@ Beta publiée sur GitHub, issue de la V0.90.97 RC31 File validée. Les évolutio
 **Historique synthétique des évolutions depuis la série 0.70 jusqu’à V0.90.88-beta RC1**  
 *Mise à jour : 14 novembre 2026*
 
-Ce document présente les nouveautés et corrections marquantes pour les utilisateurs. Il complète le [changelog détaillé](changelog.md), qui reste la référence pour les changements techniques. L’historique source disponible commence à **0.71.5** : aucune entrée 0.70.x non documentée n’a été reconstituée.
+Ce document présente les nouveautés et corrections marquantes pour les utilisateurs. Il complète le [changelog détaillé](./changelog.html), qui reste la référence pour les changements techniques. L’historique source disponible commence à **0.71.5** : aucune entrée 0.70.x non documentée n’a été reconstituée.
 
 ## V0.90.88-beta RC1 — Animation des lignes de flux
 - Nouveau réglage **« Inverser le sens de l’animation »** dans **Propriétés → Style**, à côté des options de halo.

@@ -8,6 +8,24 @@ title: Historique des versions
 
 [Résumé des évolutions](./changelog-light.html) · [Guide utilisateur](./)
 
+## V1.0.4 Stable — 27/12/2026
+
+- Confirmation facultative des actions et visibilité du bouton historique par tuile.
+- Suivi énergétique Eficia avec comparaison multisite.
+- Suivi de production BoxOnLine, TestForge et cadenceur ATS.
+- Correction du tarif Linky et conservation des affectations manuelles.
+
+### Personnalisation et lecture des données
+
+- Protection de toutes les actions ou d’une sélection par fenêtre, appui prolongé ou combinaison des deux.
+- Accès à l’historique du retour d’état sans actionner l’équipement. Mode automatique pour les valeurs directement cliquables.
+- Échelles Eficia individuelles, communes ou fixes, détail horaire et indication des périodes incomplètes.
+- Graphiques de production sur plage horaire configurable, comparaison des taux horaires et journaliers.
+- Formats Normal, Compact et Mini, réglage des valeurs et des seuils. Affichage groupé Réalisé / Objectif sur ATS.
+- Distinction entre l’option tarifaire du contrat et la période active du compteur Linky.
+
+[Exemples et réglages de la V1.0.4](./guide-104.html)
+
 ## V1.0.2 Stable — 12/12/2026
 
 Version disponible sur le Market Jeedom, issue de la Beta V0.90.100. Installation Stable depuis le Market validée sur Jeedom.

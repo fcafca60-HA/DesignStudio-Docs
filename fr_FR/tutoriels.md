@@ -43,3 +43,8 @@ Dans **Import Jeedom → Agenda**, sélectionnez un calendrier ; choisissez List
 Configurez un bouton HTTP(S), choisissez le même onglet ou un nouvel onglet et, si nécessaire, la confirmation ou le PIN. Le paramètre `?page=` permet de cibler une page autorisée du Kiosque de destination. Les permissions du token restent applicables.
 
 [Consulter l’aide détaillée](./help.html)
+
+
+## Pour aller plus loin
+
+[Guide pratique V1.0.4 · Protéger une action, personnaliser les tuiles et lire les graphiques](./guide-104.html)

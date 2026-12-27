@@ -6,7 +6,7 @@ title: QuickStart
 
 # QuickStart - Installation et démarrage
 
-1. Dans le Market Jeedom, installez **Jeedom Design Studio** en canal **Stable** (V1.0.2) ou **Beta** (V0.90.100) et activez-le.
+1. Dans le Market Jeedom, installez **Jeedom Design Studio** en canal **Stable** (V1.0.4) ou **Beta** (V0.90.100) et activez-le.
 2. Configurez, si nécessaire, les utilisateurs, droits d'accès et le mode Kiosque.
 3. Ouvrez **Plugins > Organisation > Jeedom Design Studio**.
 4. Cliquez sur **+ Jeedom > Importer TOUT le Dashboard Jeedom**.
@@ -32,3 +32,8 @@ L’assistant **Importer TOUT le Dashboard Jeedom** reconnaît les équipements 
 ## Après installation
 
 Vérifiez le numéro de version affiché en bas de Design Studio. Pour les Kiosques et les nouvelles tuiles, consultez les [tutoriels](./tutoriels.html).
+
+
+## Pour aller plus loin
+
+[Guide pratique V1.0.4 · Protéger une action, personnaliser les tuiles et lire les graphiques](./guide-104.html)
