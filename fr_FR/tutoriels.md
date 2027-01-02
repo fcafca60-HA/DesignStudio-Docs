@@ -48,3 +48,6 @@ Configurez un bouton HTTP(S), choisissez le même onglet ou un nouvel onglet et,
 ## Pour aller plus loin
 
 [Guide pratique V1.0.4 · Protéger une action, personnaliser les tuiles et lire les graphiques](./guide-104.html)
+
+
+[Guide pratique V1.0.8 — nouvelles tuiles et réglages](./guide-108.html)

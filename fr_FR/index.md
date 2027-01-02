@@ -6,13 +6,26 @@ title: Jeedom Design Studio - Guide utilisateur
 
 # Jeedom Design Studio
 
-**Stable V1.0.4 · Beta V0.90.100 — décembre 2026**
+**Stable V1.0.8 · Beta V0.90.100 — janvier 2027**
 
 Créez et personnalisez des pages de supervision Jeedom : tuiles interactives, températures, éclairage, énergie, thermostats, historique, Smart Layout, seuils de couleurs, animations et mode Kiosque.
 
 > Avant toute mise à jour, faites une sauvegarde de vos pages avant la mise à jour et vérifiez les autorisations des utilisateurs.
 
 > **Licence :** utilisation gratuite dans les conditions de la [licence non commerciale](./licence.html). Toute exploitation commerciale du logiciel nécessite une autorisation écrite préalable.
+
+## Nouveautés de la Stable V1.0.8
+
+- OCPP : quatre styles animés, sessions locales natives en administrateur et prise en charge des Virtuels sans requête de transactions invalide.
+- Suivi Universel : choix des jours, plages horaires et exclusions de dates, précision réglable et palette personnalisable.
+- Logmanager, Network Center, Script Control et BLE Center : styles animés, supervision et radar AlarmCom.
+- Assistant Énergie : génération de pages personnalisables avec tuiles et flux ordinaires, puissance signée et sens de chaque branche configurable.
+- Équipements et Virtuels : curseurs ACTION natifs, saisie directe, options Liste/Couleur/Message, regroupement INFO et réglage.
+- Pages : ajustement à la largeur ou à l’écran, correction du défilement et conservation des dimensions existantes.
+- Indicateurs miniatures : batterie avec pourcentage centré, animation de remplissage et pulsation de charge.
+- Caméra HTTP/JPEG/MJPEG et supervision BLEA conservées ; les autres équipements utilisent les mécanismes Jeedom. Aucun changement de design imposé.
+
+[Guide pratique V1.0.8](./guide-108.html) · [Résumé des évolutions](./changelog-light.html)
 
 ## Nouveautés de la Stable V1.0.4
 

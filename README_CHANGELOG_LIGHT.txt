@@ -1,4 +1,4 @@
-Design Studio - documentation publique V0.90.88 RC1
-Le fichier fr_FR/changelog-light.md resume les evolutions depuis la serie 0.70 (premiere entree disponible : 0.71.5).
-Le fichier fr_FR/changelog.md contient le journal technique complet.
-Archive documentaire uniquement : aucun code plugin n est modifie.
+Design Studio - documentation publique Stable V1.0.8
+fr_FR/changelog-light.md : résumé des évolutions.
+fr_FR/changelog.md : historique détaillé.
+Archive documentaire uniquement : aucun code plugin modifié.

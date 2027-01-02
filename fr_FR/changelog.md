@@ -8,6 +8,31 @@ title: Historique des versions
 
 [Résumé des évolutions](./changelog-light.html) · [Guide utilisateur](./)
 
+## V1.0.8 Stable — 02/01/2027
+
+- OCPP : quatre styles animés, sessions locales natives en administrateur et prise en charge des Virtuels sans requête de transactions invalide.
+- Suivi Universel : choix des jours, plages horaires et exclusions de dates, précision réglable et palette personnalisable.
+- Logmanager, Network Center, Script Control et BLE Center : styles animés, supervision et radar AlarmCom.
+- Assistant Énergie : génération de pages personnalisables avec tuiles et flux ordinaires, puissance signée et sens de chaque branche configurable.
+- Équipements et Virtuels : curseurs ACTION natifs, saisie directe, options Liste/Couleur/Message, regroupement INFO et réglage.
+- Pages : ajustement à la largeur ou à l’écran, correction du défilement et conservation des dimensions existantes.
+- Indicateurs miniatures : batterie avec pourcentage centré, animation de remplissage et pulsation de charge.
+- Caméra HTTP/JPEG/MJPEG et supervision BLEA conservées ; les autres équipements utilisent les mécanismes Jeedom. Aucun changement de design imposé.
+
+### Réglages et compatibilité
+
+- Les sessions OCPP natives restent réservées aux administrateurs ; les Virtuels utilisent leurs INFO et historiques sans requête native.
+- Les actions restent soumises aux droits et protections Jeedom. La caméra conserve son accès HTTP/JPEG/MJPEG direct.
+- Voir le [guide pratique V1.0.8](./guide-108.html) pour les réglages détaillés.
+
+## V1.0.6 Stable — 28/12/2026
+
+- Date et Heure propose quatre styles, un fuseau horaire et des animations.
+- Suivi Universel reprend les tuiles Suivi Énergie et Suivi Conso. Il accepte les commandes numériques historisées, avec une période de 1 à 31 jours et cinq présentations graphiques.
+- Enedis dispose de sa propre tuile. Les mesures d’autres équipements, notamment Solplanet, restent utilisables dans Suivi Universel.
+- Monitoring ajoute les jauges Glass et la lecture des champs composés. Héliotrope propose un panorama solaire animé.
+- Sur smartphone, les graphiques adaptent leur hauteur au contenu. Les actualisations successives ne doivent plus agrandir les tuiles Mini et leurs voisines.
+
 ## V1.0.4 Stable — 27/12/2026
 
 - Confirmation facultative des actions et visibilité du bouton historique par tuile.

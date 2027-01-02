@@ -5,8 +5,9 @@ title: Jeedom Design Studio
 
 # Jeedom Design Studio
 
-Documentation publique du plugin **Jeedom Design Studio** — Stable **V1.0.4** et Beta **V0.90.100**.
+Documentation publique du plugin **Jeedom Design Studio** — Stable **V1.0.8** et Beta **V0.90.100**.
 
+- [Guide pratique V1.0.8]({{ '/fr_FR/guide-108.html' | relative_url }})
 - [Guide pratique V1.0.4]({{ '/fr_FR/guide-104.html' | relative_url }})
 - [Documentation en français]({{ '/fr_FR/' | relative_url }})
 - [Licence et conditions d’utilisation]({{ '/fr_FR/licence.html' | relative_url }})
